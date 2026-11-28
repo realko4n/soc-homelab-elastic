@@ -17,6 +17,7 @@
 * [`01-infrastructure-setup/`](./01-infrastructure-setup/README.md) — Развертывание виртуальных машин, настройка сети, установка и конфигурация Elasticsearch и Kibana.
 * [`02-endpoint-telemetry/`](./02-endpoint-telemetry/README.md) — Установка Sysmon с кастомной конфигурацией и настройка отправки логов через Winlogbeat.
 * [`03-attack-simulations/`](./03-attack-simulations/README.md) — Практические сценарии атак, их разбор по MITRE ATT&CK, KQL-запросы для поиска и рекомендации по защите.
+* [`04-detection-engineering/`](./04-detection-engineering/README.md) — Создание правил корреляции в Elastic Security (MITRE ATT&CK), настройка автоматического алертинга и анализ срабатываний.
 
 ## 🎯 Отрабатываемые навыки
 * Развертывание и администрирование **Elastic Stack (ELK)** в Linux.
